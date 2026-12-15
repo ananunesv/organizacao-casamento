@@ -11,5 +11,4 @@ Site de planejamento do casamento (15/01/2027, Sítio Geranium). É uma página 
 ## Observações
 
 - As caixinhas do checklist e dos detalhes ficam salvas no navegador de quem marcou (localStorage), não no GitHub.
-- Os links da seção "Orçamentos" apontam para páginas no claude.ai, que só abrem para o dono da conta.
 - O site traz telefones de fornecedores e detalhes da família: se não quiser que fique público, use um repositório privado (GitHub Pages em repositório privado exige plano pago) ou não divulgue o link.
